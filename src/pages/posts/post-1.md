@@ -34,7 +34,7 @@ tags: ["hummingbird", "astro", "css", "github-actions", "wgu"]
 
     </div><br>
     
-    AI will strictly only be used to assist in document creation, summaries, and guidance. AI can be a fantastic tool; however, the musician in me just finds it... *icky* to allow it to do everything.
+    AI tools will be used strictly to assist with drafting documentation, summarizing existing materials, and providing conceptual guidance, with myself verifying all information. AI can be a fantastic tool; however, the musician in me just finds it... *icky* to allow it to do everything.
 
     Some of the features I decided on:
     - Microphone Input and Detection
