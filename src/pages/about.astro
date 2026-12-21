@@ -1,12 +1,28 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
-<BaseLayout>
-	<body>
-		<h1>About Me</h1>
-        <h2>...And my new Astro site!</h2>
 
-        <p>This is designed to be a blog to document my journey through different development projects.</p>
-        <p>This site will receive updates including difficulties I'm having, thoughts I have on the project, and of course... progress!</p>
-	</body>
+<BaseLayout title="About Me">
+    <h1>About Me</h1>
+
+    <p>
+        Hi! I'm Felix! I'm a budding developer and musician native to Asheville,
+        North Carolina. This blog is primarily designed for my journey through
+        the projects that I work on.
+    </p>
+    <h2>Things I'm Working On</h2>
+    <ul>
+        <li>
+            <strong>
+                <a href="https://github.com/Elyriand21/hummingbird-singing-game">
+                    Hummingbird (Planned)
+                </a>
+            </strong>
+            : A browser game to train pitch<br>
+                <ul><li><i>JavaScript (migrating to TypeScript), the Web Audio API and HTML Canvas, built with Vite and deployed to GitHub Pages</i></li></ul>
+        </li>
+        <li>This blog:
+            <ul><li><i>Astro, Markdown, Simple.css, Node.js, deployed to GitHub Pages with GitHub Actions.</i></li></ul>
+        </li>
+    </ul>
 </BaseLayout>
