@@ -1,0 +1,13 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+
+const {frontmatter} = Astro.props
+const formattedDate = new Date(frontmatter.pubDate).toLocaleDateString("en-US", {timeZone: "UTC", month: "long", day: "numeric", year: "numeric"})
+
+---
+
+<BaseLayout title={frontmatter.title}>
+    <h1>{frontmatter.title}</h1>
+    <small>{formattedDate}</small>
+    <slot />
+</BaseLayout>
