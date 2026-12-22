@@ -50,7 +50,7 @@ Thankfully, one of my friends is a mechanic and was able to order me 2 new tires
 
 4. **console.log("HERE)**: The amount of debugging spent just **today** surmounts any previous that i've had to do. Everytime I would try a new attempt, *something* inevitably broke and I would have to trace through the stack call to see what happened.
 
-    One of the most embarrassing ones that happend was `Cannot read the properties of null` which I spent... **30** minutes on fixing alone. The problem? <small>*I forgot to save the `index.html`</small>
+    One of the most embarrassing ones that happend was `Cannot read the properties of null` which I spent... **30** minutes on fixing alone. The problem? <small>*I forgot to save the `index.html`*</small>
 
     I had several issues with functions doing the `return` in the wrong section *(or not at all)* and a call missing it's `await` so that `status.state` was never `denied`. The app worked fine, just never showed that was the case.
 
