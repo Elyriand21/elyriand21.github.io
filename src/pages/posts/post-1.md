@@ -1,5 +1,6 @@
 ---
 title: "Here's to the beginning!"
+postNumber: 1
 pubDate: 2026-12-20
 layout: '../../layouts/PostLayout.astro'
 description: 'The beginning of something... hopefully great.'

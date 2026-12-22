@@ -1,13 +1,28 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
+import type { MarkdownInstance } from 'astro';
+
+interface PostMeta { title: string; postNumber: number; pubDate: string; author: string; description: string; layout: string; tags: Array<string>}
 
 const {frontmatter} = Astro.props
 const formattedDate = new Date(frontmatter.pubDate).toLocaleDateString("en-US", {timeZone: "UTC", month: "long", day: "numeric", year: "numeric"})
 
+const posts = Object.values(import.meta.glob<MarkdownInstance<PostMeta>>('../pages/posts/*.md', { eager: true }));
+
+const sortedList = posts.sort((a,b) => a.frontmatter.postNumber - b.frontmatter.postNumber);
+
+const currentPos = sortedList.findIndex((i) => i.frontmatter.postNumber === frontmatter.postNumber);
+
+const nextNeighbor = sortedList[currentPos + 1];
+const prevNeighbor = sortedList[currentPos - 1];
 ---
 
 <BaseLayout title={frontmatter.title}>
     <h1>{frontmatter.title}</h1>
     <small>{formattedDate}</small>
     <slot />
+    <nav style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
+        {prevNeighbor && <a href={prevNeighbor.url}>← Previous: {prevNeighbor.frontmatter.title}</a> }
+        {nextNeighbor && <a href={nextNeighbor.url} style={{ marginLeft: 'auto' }}>Next: {nextNeighbor.frontmatter.title} →</a> }
+    </nav>
 </BaseLayout>

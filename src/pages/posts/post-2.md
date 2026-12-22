@@ -1,5 +1,6 @@
 ---
 title: "A slow start..."
+postNumber: 2
 pubDate: 2026-12-20
 layout: '../../layouts/PostLayout.astro'
 description: "Okay, we actually doing stuff now!"
