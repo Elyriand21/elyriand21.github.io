@@ -11,7 +11,7 @@ const posts = Object.values(import.meta.glob<MarkdownInstance<PostMeta>>('../pag
 
 const sortedList = posts.sort((a,b) => a.frontmatter.postNumber - b.frontmatter.postNumber);
 
-const currentPos = sortedList.findIndex((i) => i.frontmatter.postNumber === frontmatter.postNumber);
+const currentPos = sortedList.findIndex((post) => post.frontmatter.postNumber === frontmatter.postNumber);
 
 const nextNeighbor = sortedList[currentPos + 1];
 const prevNeighbor = sortedList[currentPos - 1];
